@@ -119,6 +119,10 @@ npm start
 3. **Drift Detection:** Computes a drift signature (`enabled::value`) for each flag across all environments. If more than one unique signature exists, the row is marked as `! DRIFT`.
 4. **Live Updates:** Sends live `PATCH` requests to `/environments/{env_key}/featurestates/{id}/` whenever you toggle, promote, or sync, then refreshes the matrix immediately.
 
+
+
+<img width="774" height="307" alt="image" src="https://github.com/user-attachments/assets/7784b812-931c-490d-a8cf-f30c77f30e99" />
+
 ---
 
 
